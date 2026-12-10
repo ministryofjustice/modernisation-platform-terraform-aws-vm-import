@@ -7,6 +7,4 @@ tmp/
 .terraform.lock.hcl
 *.tsv
 .idea/
-.tfsec/
-.tfsec/*
 megalinter-reports

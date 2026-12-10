@@ -142,7 +142,7 @@ data "aws_iam_policy_document" "vmimport-trust-policy" {
   }
 }
 
-#tfsec:ignore:aws-iam-no-policy-wildcards
+
 resource "aws_iam_policy" "vmimport-policy" {
   #checkov:skip=CKV_AWS_289: "Wildcard used as this is a consumable module"
   #checkov:skip=CKV_AWS_290: "Wildcard used as this is a consumable module"
